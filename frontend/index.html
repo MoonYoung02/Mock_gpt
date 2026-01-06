@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GPT Chat</title>
+  </head>
+  <body>
+    <h1>GPT에게 말 걸기</h1>
+
+    <!-- 대화 출력 영역 -->
+    <div
+      id="chat-box"
+      style="
+        border: 1px solid #ccc;
+        padding: 10px;
+        width: 400px;
+        height: 200px;
+        overflow-y: auto;
+      "
+    ></div>
+
+    <!-- 입력창 + 버튼 -->
+    <input type="text" id="user-input" placeholder="메시지를 입력하세요" />
+    <button id="send-button">보내기</button>
+
+    <!-- JS 연결 -->
+    <script src="app.js"></script>
+  </body>
+</html>
